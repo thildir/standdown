@@ -8,7 +8,7 @@ Made for **WoW Forever** (interface 16001). No dependencies, no libraries, one s
 
 1. Download the latest release and unzip it.
 2. Put the `Standdown` folder in `World of Warcraft\_forever_\Interface\AddOns\`.
-3. Restart the game or type `/reload`.
+3. Restart the game. A new addon only loads when the game starts; `/reload` is not enough.
 
 ## Use
 
